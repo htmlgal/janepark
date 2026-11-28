@@ -39,7 +39,7 @@ a { color: inherit; }
 .wrap { width: min(var(--max), 100% - 2.5rem); margin-inline: auto; }
 .eyebrow {
   font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: 1.25rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
